@@ -1,0 +1,15 @@
+{
+  "name": "★ Ricevute",
+  "short_name": "Ricevute",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0F766E",
+  "theme_color": "#0F766E",
+  "icons": [
+   {
+    "src": "icon.svg",
+    "sizes": "any",
+    "type": "image/svg+xml"
+   }
+  ]
+}
